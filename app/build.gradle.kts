@@ -9,6 +9,7 @@ plugins {
 android {
     namespace = "id.web.izs.nettools"
     compileSdk = 37
+    compileSdkMinor = 2
 
     // Release keystore: local `keystore.properties` (gitignored) or CI env
     // (KEYSTORE_FILE + KEYSTORE_PASSWORD + KEY_ALIAS + KEY_PASSWORD).
